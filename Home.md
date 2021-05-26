@@ -16,6 +16,8 @@
   - MDDしている8割の会社はモデルコンパイラに手を入れてません。
 
 ## Memory サイズ比較
+![12](https://user-images.githubusercontent.com/44840163/119652008-90c68800-be60-11eb-9a37-2a36ed2fd1f6.png)
+
 | | legacy | Bridge Point | 他社製品|
 ----|----|----|----
 |ROM|57,232byte|62,071byte|214,289byte|
